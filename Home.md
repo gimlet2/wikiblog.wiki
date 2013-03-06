@@ -1,1 +1,7 @@
-Welcome to the wikiblog wiki!
+#Welcome to the WikiBlog!
+
+My name is Andrei Chernyshev aka gimlet. I'm a software developer most of time. I like to make smth new. This blog is planed to be a storage of my ideas that comes to my mind time to time.
+
+Thanks for atterntion!
+****
+Andrei
