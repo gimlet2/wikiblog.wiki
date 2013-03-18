@@ -11,6 +11,7 @@
 ## Education
 * 2004 &mdash; 2009 **Irkutsk State University(ISU)**, Institute of Math, Economics and Informatics in Irkutsk, Russia. Got Specialist Degree in math and programming. Diploma with honors.
 * 01.2009 - 06.2009 **University of Deusto**, ESID in Bilbao, Spain. Participated in Erasmus-Mundus exchange program for ungraduate students. 
+
 ## Work Experience
 * 10.2004 - 10.2007 –  **“Unicom”**, small students software development company opened with the help of **“TEMPUS TASIS”** program and ISU. Worked as PHP-developer, later as project manager. Got base knowledge of web development and teamwork. 
 * 10.2007 - 09.2009 – **“SyscomSoft”**, software development company in Irkutsk, Java-developer. Worked on junior position in web development. Got base practice Java dev skills and experience in GNU/Linux. 
@@ -28,8 +29,10 @@
 * I know how to do mobile applications for Android and web-based. 
 * I am always happy about researching cutting edge technologies.
 * I am in good relations with GNU/Linux.
+
 ## Additional Info
-###Conferences:<br/>
+
+###Conferences:
 * Nonick 2009 – 28 April 2009. I presented my project about automated posting upcoming events from Google Calendar to Twitter.
 * The conference of young scientists of Math at Angasolka, Russia – Presented the project of automatic generation of web-application based on metadata of database structure. The paper was published in related scientific magazine.
 
