@@ -10,7 +10,7 @@
 **location**: [Serbia, Belgrade](http://goo.gl/maps/8YVe5)
 ## Education
 * 2004 &mdash; 2009 **Irkutsk State University(ISU)**, Institute of Math, Economics and Informatics in Irkutsk, Russia. Got Specialist Degree in math and programming. Diploma with honors.
-* 01.2009 - 06.2009 **University of Deusto**, ESID in Bilbao, Spain. Participated in Erasmus-Mundus exchange program for ungraduate students. 
+* 01.2009 - 06.2009 **University of Deusto**, ESID in Bilbao, Spain. Participated in Erasmus-Mundus exchange program for undergraduates. 
 
 ## Work Experience
 * 10.2004 - 10.2007 –  **“Unicom”**, small students software development company opened with the help of **“TEMPUS TASIS”** program and ISU. Worked as PHP-developer, later as project manager. Got base knowledge of web development and teamwork. 
