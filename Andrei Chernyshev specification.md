@@ -13,22 +13,22 @@
 * 01.2009 - 06.2009 **University of Deusto**, ESID in Bilbao, Spain. Participated in Erasmus-Mundus exchange program for undergraduates. 
 
 ## Work Experience
-* 10.2004 - 10.2007 –  **“Unicom”**, small students software development company opened with the help of **“TEMPUS TASIS”** program and ISU. Worked as PHP-developer, later as project manager. Got base knowledge of web development and teamwork. 
-* 10.2007 - 09.2009 – **“SyscomSoft”**, software development company in Irkutsk, Java-developer. Worked on junior position in web development. Got base practice Java dev skills and experience in GNU/Linux. 
-* 12.2009 - 03.2010 – **“ISPSystem”**, software company develops servers administration tools, C/C++ developer.
-* 04.2010 - present time – **“Ozero”**, outsourcing software development company , Java-developer. Working for "[Rockit](http://www.rockit.me/)" startup and "[LegalMonkeys](http://legalmonkeys.com/)" company. Work on developing REST services with JavaEE, web-ui with JSF and GWT. Practice Agile, pair programming, TDD, BDD, Continuous Delivery.
+* 10.2004 - 10.2007 –  **“Unicom”**(Irkutsk, Russia) PHP-developer (also project manager) Gained knowledge of web development and teamwork.
+* 10.2007 - 09.2009 – **“SyscomSoft”**(Irkutsk, Russia) Java-developer. Performed web development using Java, Linux, AlfrescoCMS, OpenCMS.
+* 12.2009 - 03.2010 – **“ISPSystem”**(Irkutsk, Russia) C/C++ developer. Developed servers administration tools.
+* 09.2009 - 05.2011 – **Irkutsk State University(ISU)**, Institute of Math, Economics and Informatics (Irkutsk, Russia) Lecturer of DataBases course and Software Development.
+* 04.2010 - present time – **“Ozero”**(Belgrade, Serbia) Java-developer. Working for "[Rockit](http://www.rockit.me/)" startup and "[LegalMonkeys](http://legalmonkeys.com/)" company. Worked on multiple projects as a member of an agile development team. Development practices include pair programming, test-driven development, behavior-driven development, continuous delivery. Technologies include Java EE (JSF, JPA) GWT, Maven, subversion, git, Android, liquibase, MySql, Amazon Web Services based on a REST architecture.
 
 ## Technologies
-* I know how to do Agile, TDD, BDD, Continuous Delivery, REST, pair-programming. 
-* I know how to build build process with Jenkins, Maven and Nexus and keep eye on code quality with CheckStyle, Findbugs, Codecoverage tools and Sonar.
-* I know how to manage project structure and dependencies with Maven. 
-* I know how to test with JUnit, TestNG, Selenium and Cucumber.
-* I know how to make RESTful  webservices with Java EE6, JAXB,  JAX-RS(Jersey) as well as with Node.js or Python.
-* I know how to make UI with GWT, JSF, JavaScript and HTML5 with CSS.
-* I know how to use git, svn and other cvs.
-* I know how to do mobile applications for Android and web-based. 
-* I am always happy about researching cutting edge technologies.
-* I am in good relations with GNU/Linux.
+* Frameworks: Java EE, JSF, JPA, JAXB, GWT, Seam and Node.js
+* Continuous Delivery: Jenkins, Git, Subversion, Maven, Nexus and Liquibase
+* Database: MySql, Postgress, MongoDB, CauchDB
+* Code quality: CheckStyle, Findbugs, Codecoverage, Sonar and JSHint
+* Web: JavaScript, CoffeeScript, HTML5, CSS, JQuery, AngularJS
+* Testing: JUnit, TestNG, Selenium and Cucumber
+* Mobile: Android
+* Platforms: Linux, OS X, and Windows
+* Architectures: RESTful webservices, server-side web, client-side web
 
 ## Additional Info
 
