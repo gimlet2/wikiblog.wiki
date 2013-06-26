@@ -1,5 +1,6 @@
 ## Contact Information
-**name:** Andrei Chernyshev
+<img width="180px" src="https://dl.dropboxusercontent.com/u/4094109/_DSC8763-s.jpg" align="right"/>
+**name:** Andrei Chernyshev 
 
 **email (gtalk as well):** [andrey.chernishov@gmail.com](mailto:andrey.chernishov@gmail.com)
 
