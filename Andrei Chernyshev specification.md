@@ -18,7 +18,8 @@
 * 10.2007 - 09.2009 – **“SyscomSoft”**(Irkutsk, Russia) Java-developer. Performed web development using Java, Linux, AlfrescoCMS, OpenCMS.
 * 12.2009 - 03.2010 – **“ISPSystem”**(Irkutsk, Russia) C/C++ developer. Developed servers administration tools.
 * 09.2009 - 05.2011 – **Irkutsk State University(ISU)**, Institute of Math, Economics and Informatics (Irkutsk, Russia) Lecturer of DataBases course and Software Development.
-* 04.2010 - present time – **“Ozero”**(Belgrade, Serbia) Java-developer. Working for "[Rockit](http://www.rockit.me/)" startup and "[LegalMonkeys](http://legalmonkeys.com/)" company. Worked on multiple projects as a member of an agile development team. Development practices include pair programming, test-driven development, behavior-driven development, continuous delivery. Technologies include Java EE (JSF, JPA) GWT, Maven, subversion, git, Android, liquibase, MySql, Amazon Web Services based on a REST architecture.
+* 04.2010 - 05.2013 – **“Ozero”**(Belgrade, Serbia) Java-developer. Participated in "[Rockit](http://www.rockit.me/)" startup and "[LegalMonkeys](http://legalmonkeys.com/)" company project. Worked as a member of an Agile development team. Following development practices were used: pair programming, test-driven development, behavior-driven development, continuous delivery, Scrum. And technologies such as Java EE (JSF, JPA) GWT, Maven, subversion, git, Android, liquibase, MySql, Amazon Cloud, Web Services based on a REST architecture.
+* 10.2013 - present time - **“[Digibonus](http://www.digibonus.com/)“**(Belgrade, Serbia) Java-developer. 
 
 ## Technologies
 * Frameworks: Java EE, JSF, JPA, JAXB, GWT, Seam and Node.js
