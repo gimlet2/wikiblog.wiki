@@ -37,7 +37,7 @@
 ### Side projects
  * CKEditor Google Web Font [plugin](http://ckeditor.com/addon/ckeditor-gwf-plugin) - https://github.com/gimlet2/ckeditor-gwf-plugin
 
-###Conferences:
+###Conferences
 * Nonick 2009 – 28 April 2009. I presented my project about automated posting upcoming events from Google Calendar to Twitter.
 * The conference of young scientists of Math at Angasolka, Russia – 2010. Presented the project of automatic generation of web-application based on metadata of database structure. The paper was published in related scientific magazine.
 
