@@ -36,6 +36,7 @@
 
 ### Side projects
  * CKEditor Google Web Font [plugin](http://ckeditor.com/addon/ckeditor-gwf-plugin) - https://github.com/gimlet2/ckeditor-gwf-plugin
+ * redis-cache - is a wrapper around jedis Redis client to simplify caching. https://github.com/gimlet2/redis-cache
 
 ###Conferences
 * Nonick 2009 – 28 April 2009. I presented my project about automated posting upcoming events from Google Calendar to Twitter.
