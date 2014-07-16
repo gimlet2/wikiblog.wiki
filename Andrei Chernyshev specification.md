@@ -19,7 +19,8 @@
 * 12.2009 - 03.2010 – **“ISPSystem”**(Irkutsk, Russia) C/C++ developer. Developed servers administration tools.
 * 09.2009 - 05.2011 – **Irkutsk State University(ISU)**, Institute of Math, Economics and Informatics (Irkutsk, Russia) Lecturer of DataBases course and Software Development.
 * 04.2010 - 05.2013 – **“Ozero”**(Belgrade, Serbia) Java-developer. Participated in "[Rockit](http://www.rockit.me/)" startup and "[LegalMonkeys](http://legalmonkeys.com/)" company project. Worked as a member of an Agile development team. Following development practices were used: pair programming, test-driven development, behavior-driven development, continuous delivery, Scrum. And technologies such as Java EE (JSF, JPA) GWT, Maven, subversion, git, Android, liquibase, MySql, Amazon Cloud, Web Services based on a REST architecture.
-* 10.2013 - present time - **“[Digibonus](http://www.digibonus.com/)“**(Belgrade, Serbia) Java-developer. 
+* 10.2013 - 06.2014 - **“[Digibonus](http://www.digibonus.com/)“**(Belgrade, Serbia) Java-developer. Worked as part of the team to develop “Digibonus“ marketing platform. Technologies such as Spring, Hibernate, Redis, Amazon Cloud were used.
+* 07.2014 - present time - **“[Deploy Inc.](http://deployinc.com/)“**(Belgrade, Serbia) Senior Software Engineer.
 
 ## Technologies
 * Frameworks: Java EE, JSF, JPA, JAXB, GWT, Seam and Node.js
