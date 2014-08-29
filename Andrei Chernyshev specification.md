@@ -23,7 +23,7 @@
 * 07.2014 - present time - **“[Deploy Inc.](http://deployinc.com/)“**(Belgrade, Serbia) Senior Software Engineer.
 
 ## Technologies
-* Frameworks: Java EE, JSF, JPA, JAXB, GWT, Seam and Node.js
+* Frameworks: Java EE, JSF, JPA, JAXB, GWT, Seam, Node.js, Scala
 * Continuous Delivery: Jenkins, Git, Subversion, Maven, Nexus and Liquibase
 * Database: MySql, Postgress, MongoDB, CauchDB
 * Code quality: CheckStyle, Findbugs, Codecoverage, Sonar and JSHint
@@ -39,6 +39,7 @@
  * CKEditor Google Web Font [plugin](http://ckeditor.com/addon/ckeditor-gwf-plugin) - https://github.com/gimlet2/ckeditor-gwf-plugin
  * redis-cache - is a wrapper around jedis Redis client to simplify caching. https://github.com/gimlet2/redis-cache
  * [Rospil Android app](https://play.google.com/store/apps/details?id=info.rospil) - Client application for Android to view news of http://rospil.info - project of Foundation against corruption in Russia. 
+ * ReversLogs - Library that allows to keep logs in memory and write just when needed. https://github.com/gimlet2/reverslogs
 
 ###Conferences
 * Nonick 2009 – 28 April 2009. I presented my project about automated posting upcoming events from Google Calendar to Twitter.
