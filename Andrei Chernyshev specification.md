@@ -40,6 +40,7 @@
  * redis-cache - is a wrapper around jedis Redis client to simplify caching. https://github.com/gimlet2/redis-cache
  * [Rospil Android app](https://play.google.com/store/apps/details?id=info.rospil) - Client application for Android to view news of http://rospil.info - project of Foundation against corruption in Russia. 
  * ReversLogs - Library that allows to keep logs in memory and write just when needed. https://github.com/gimlet2/reverslogs
+ * [Word Check API](http://word.parseapp.com/) - REST API that allows to check existence of a word. 
 
 ###Conferences
 * Nonick 2009 – 28 April 2009. I presented my project about automated posting upcoming events from Google Calendar to Twitter.
