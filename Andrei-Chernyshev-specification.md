@@ -8,7 +8,7 @@
 
 **github:** [gimlet2](https://github.com/gimlet2)
 
-**location**: [Serbia, Belgrade](http://goo.gl/maps/8YVe5)
+**location**: [Germany, Berlin](https://goo.gl/maps/azfoLJeHN6R2)
 ## Education
 * 2004 &mdash; 2009 **Irkutsk State University(ISU)**, Institute of Math, Economics and Informatics in Irkutsk, Russia. Got Specialist Degree in math and programming. Diploma with honors.
 * 01.2009 - 06.2009 **University of Deusto**, ESID in Bilbao, Spain. Participated in Erasmus-Mundus exchange program for undergraduates. 
