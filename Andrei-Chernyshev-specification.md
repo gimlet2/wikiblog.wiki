@@ -14,14 +14,14 @@
 * 01.2009 - 06.2009 **University of Deusto**, ESID in Bilbao, Spain. Participated in Erasmus-Mundus exchange program for undergraduates. 
 
 ## Work Experience
-* 10.2004 - 10.2007 –  **“Unicom”**(Irkutsk, Russia) PHP-developer (also project manager) Gained knowledge of web development and teamwork.
-* 10.2007 - 09.2009 – **“SyscomSoft”**(Irkutsk, Russia) Java-developer. Performed web development using Java, Linux, AlfrescoCMS, OpenCMS.
-* 12.2009 - 03.2010 – **“ISPSystem”**(Irkutsk, Russia) C/C++ developer. Developed servers administration tools.
-* 09.2009 - 05.2011 – **Irkutsk State University(ISU)**, Institute of Math, Economics and Informatics (Irkutsk, Russia) Lecturer of DataBases course and Software Development.
-* 04.2010 - 05.2013 – **“Ozero”**(Belgrade, Serbia) Java-developer. Participated in "[Rockit](http://www.rockit.me/)" startup and "[LegalMonkeys](http://legalmonkeys.com/)" company project. Worked as a member of an Agile development team. Following development practices were used: pair programming, test-driven development, behavior-driven development, continuous delivery, Scrum. And technologies such as Java EE (JSF, JPA) GWT, Maven, subversion, git, Android, liquibase, MySql, Amazon Cloud, Web Services based on a REST architecture.
-* 10.2013 - 06.2014 - **“[Digibonus](http://www.digibonus.com/)“**(Belgrade, Serbia) Java-developer. Worked as part of the team to develop “Digibonus“ marketing platform. Technologies such as Spring, Hibernate, Redis, Amazon Cloud were used.
-* 07.2014 - 05.2015 - **“[Deploy Inc.](http://deployinc.com/)“**(Belgrade, Serbia) Senior Software Engineer. I'm involved in developing of "[Ray Super Remote](http://www.ray.co/)" project as backend(Spring, Scala) and Android developer.
 * 07.2015 - present - **“[GameDuell GmbH](http://inside.gameduell.com/)“**(Berlin, Germany) Java Developer.
+* 07.2014 - 05.2015 - **“[Deploy Inc.](http://deployinc.com/)“**(Belgrade, Serbia) Senior Software Engineer. I'm involved in developing of "[Ray Super Remote](http://www.ray.co/)" project as backend(Spring, Scala) and Android developer.
+* 10.2013 - 06.2014 - **“[Digibonus](http://www.digibonus.com/)“**(Belgrade, Serbia) Java-developer. Worked as part of the team to develop “Digibonus“ marketing platform. Technologies such as Spring, Hibernate, Redis, Amazon Cloud were used.
+* 04.2010 - 05.2013 – **“Ozero”**(Belgrade, Serbia) Java-developer. Participated in "[Rockit](http://www.rockit.me/)" startup and "[LegalMonkeys](http://legalmonkeys.com/)" company project. Worked as a member of an Agile development team. Following development practices were used: pair programming, test-driven development, behavior-driven development, continuous delivery, Scrum. And technologies such as Java EE (JSF, JPA) GWT, Maven, subversion, git, Android, liquibase, MySql, Amazon Cloud, Web Services based on a REST architecture.
+* 09.2009 - 05.2011 – **Irkutsk State University(ISU)**, Institute of Math, Economics and Informatics (Irkutsk, Russia) Lecturer of DataBases course and Software Development.
+* 12.2009 - 03.2010 – **“ISPSystem”**(Irkutsk, Russia) C/C++ developer. Developed servers administration tools.
+* 10.2007 - 09.2009 – **“SyscomSoft”**(Irkutsk, Russia) Java-developer. Performed web development using Java, Linux, AlfrescoCMS, OpenCMS.
+* 10.2004 - 10.2007 –  **“Unicom”**(Irkutsk, Russia) PHP-developer (also project manager) Gained knowledge of web development and teamwork.
 
 ## Technologies
 * Frameworks: Java EE, Spring, JSF, JPA, JAXB, GWT, Seam, Node.js, Scala
