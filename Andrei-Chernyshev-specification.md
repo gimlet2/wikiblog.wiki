@@ -20,14 +20,15 @@
 * 09.2009 - 05.2011 – **Irkutsk State University(ISU)**, Institute of Math, Economics and Informatics (Irkutsk, Russia) Lecturer of DataBases course and Software Development.
 * 04.2010 - 05.2013 – **“Ozero”**(Belgrade, Serbia) Java-developer. Participated in "[Rockit](http://www.rockit.me/)" startup and "[LegalMonkeys](http://legalmonkeys.com/)" company project. Worked as a member of an Agile development team. Following development practices were used: pair programming, test-driven development, behavior-driven development, continuous delivery, Scrum. And technologies such as Java EE (JSF, JPA) GWT, Maven, subversion, git, Android, liquibase, MySql, Amazon Cloud, Web Services based on a REST architecture.
 * 10.2013 - 06.2014 - **“[Digibonus](http://www.digibonus.com/)“**(Belgrade, Serbia) Java-developer. Worked as part of the team to develop “Digibonus“ marketing platform. Technologies such as Spring, Hibernate, Redis, Amazon Cloud were used.
-* 07.2014 - present time - **“[Deploy Inc.](http://deployinc.com/)“**(Belgrade, Serbia) Senior Software Engineer. I'm involved in developing of "[Ray Super Remote](http://www.ray.co/)" project as backend(Spring, Scala) and Android developer.
+* 07.2014 - 05.2015 - **“[Deploy Inc.](http://deployinc.com/)“**(Belgrade, Serbia) Senior Software Engineer. I'm involved in developing of "[Ray Super Remote](http://www.ray.co/)" project as backend(Spring, Scala) and Android developer.
+* 07.2015 - present - **“[GameDuell GmbH](http://inside.gameduell.com/)“**(Berlin, Germany) Java Developer.
 
 ## Technologies
-* Frameworks: Java EE, JSF, JPA, JAXB, GWT, Seam, Node.js, Scala
+* Frameworks: Java EE, Spring, JSF, JPA, JAXB, GWT, Seam, Node.js, Scala
 * Continuous Delivery: Jenkins, Git, Subversion, Maven, Nexus and Liquibase
-* Database: MySql, Postgress, MongoDB, CauchDB
+* Database: MySql, Postgress, Redis, MongoDB, CauchDB
 * Code quality: CheckStyle, Findbugs, Codecoverage, Sonar and JSHint
-* Web: JavaScript, CoffeeScript, HTML5, CSS, JQuery, AngularJS
+* Web: JavaScript, AngularJS, HTML5, CSS, JQuery
 * Testing: JUnit, TestNG, Selenium and Cucumber
 * Mobile: Android
 * Platforms: Linux, OS X, and Windows
@@ -39,7 +40,7 @@
  * CKEditor Google Web Font [plugin](http://ckeditor.com/addon/ckeditor-gwf-plugin) - https://github.com/gimlet2/ckeditor-gwf-plugin
  * redis-cache - is a wrapper around jedis Redis client to simplify caching. https://github.com/gimlet2/redis-cache
  * [Rospil Android app](https://play.google.com/store/apps/details?id=info.rospil) - Client application for Android to view news of http://rospil.info - project of Foundation against corruption in Russia. 
- * ReversLogs - Library that allows to keep logs in memory and write just when needed. https://github.com/gimlet2/reverslogs
+ * ReversLogs - Library that allows to keep logs in memory and write just when needed. (https://github.com/gimlet2/reverslogs-slf4j)
  * [Word Check API](http://word.parseapp.com/) - REST API that allows to check existence of a word. 
  * [BacketDB](https://github.com/gimlet2/backetdb) - Experimental NoSQL database for operating on collections of objects with aggregation functions.
 
@@ -50,5 +51,5 @@
 ###Languages
 1. Russian – native;
 2. English – fluent;
-3. Spain – base;
-4. Serbian – base.
+3. Serbian – intermediate.
+4. Spain – base;
