@@ -43,6 +43,7 @@
  * ReversLogs - Library that allows to keep logs in memory and write just when needed. (https://github.com/gimlet2/reverslogs-slf4j)
  * [Word Check API](http://word.parseapp.com/) - REST API that allows to check existence of a word. 
  * [BacketDB](https://github.com/gimlet2/backetdb) - Experimental NoSQL database for operating on collections of objects with aggregation functions.
+ * [IntervalRunning](https://apps.getpebble.com/en_US/application/5601ba5e25a99dd523000080) - Pebble sport app for interval training tracking.
 
 ###Conferences
 * Nonick 2009 – 28 April 2009. I presented my project about automated posting upcoming events from Google Calendar to Twitter.
