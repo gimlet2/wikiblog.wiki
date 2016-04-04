@@ -53,4 +53,4 @@
 1. Russian – native;
 2. English – fluent;
 3. Serbian – intermediate.
-4. Spain – base;
+4. Spanish – base;
