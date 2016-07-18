@@ -45,11 +45,12 @@
  * [BacketDB](https://github.com/gimlet2/backetdb) - Experimental NoSQL database for operating on collections of objects with aggregation functions.
  * [IntervalRunning](https://apps.getpebble.com/en_US/application/5601ba5e25a99dd523000080) - Pebble sport app for interval training tracking.
 
-###Conferences
+### Conferences
 * Nonick 2009 – 28 April 2009. I presented my project about automated posting upcoming events from Google Calendar to Twitter.
 * The conference of young scientists of Math at Angasolka, Russia – 2010. Presented the project of automatic generation of web-application based on metadata of database structure. The paper was published in related scientific magazine.
+* Making talks on Hack&Tell meetup
 
-###Languages
+### Languages
 1. Russian – native;
 2. English – fluent;
 3. Serbian – intermediate.
