@@ -1,5 +1,5 @@
 ## Contact Information
-<img width="180px" src="https://dl.dropboxusercontent.com/u/4094109/_DSC8763-s.jpg" align="right"/>
+<img width="180px" src="https://photos-3.dropbox.com/t/2/AACetSB-Kpx8CTEQyNbKLpushJcPiyogXQ6l_Yj5-jkvHA/12/4094109/jpeg/32x32/3/1499277600/0/2/_DSC8763-s.jpg/EPrEiQMY5x0gAigC/cVao9Qz0CEhSOAO5JgVZfgbYoQnunc5qLwHjviCmIik?dl=0&size=2048x1536&size_mode=3" align="right"/>
 **name:** Andrei Chernyshev 
 
 **email (gtalk as well):** [andrey.chernishov@gmail.com](mailto:andrey.chernishov@gmail.com)
