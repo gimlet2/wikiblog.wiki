@@ -1,5 +1,6 @@
 ## Contact Information
 <img width="180px" src="https://photos-3.dropbox.com/t/2/AACetSB-Kpx8CTEQyNbKLpushJcPiyogXQ6l_Yj5-jkvHA/12/4094109/jpeg/32x32/3/1499277600/0/2/_DSC8763-s.jpg/EPrEiQMY5x0gAigC/cVao9Qz0CEhSOAO5JgVZfgbYoQnunc5qLwHjviCmIik?dl=0&size=2048x1536&size_mode=3" align="right"/>
+
 **name:** Andrei Chernyshev 
 
 **email (gtalk as well):** [andrey.chernishov@gmail.com](mailto:andrey.chernishov@gmail.com)
@@ -8,13 +9,16 @@
 
 **github:** [gimlet2](https://github.com/gimlet2)
 
+**blog:** https://medium.com/@andrei.chernyshev
+
 **location**: [Germany, Berlin](https://goo.gl/maps/azfoLJeHN6R2)
 ## Education
 * 2004 &mdash; 2009 **Irkutsk State University(ISU)**, Institute of Math, Economics and Informatics in Irkutsk, Russia. Specialist Degree in math and programming. Diploma with honors.
 * 01.2009 - 06.2009 **University of Deusto**, ESID in Bilbao, Spain. Participated in Erasmus-Mundus exchange program for undergraduates. 
 
 ## Work Experience
-* 06.2015 - present - **“[GameDuell GmbH](http://inside.gameduell.com/)“**(Berlin, Germany) Java Developer.
+* 12.2016 - present time - **“[Outfittery Gmbh](https://www.outfittery.de)“**(Berlin, Germany) Senior Software Engineer, Microservices in Kotlin.
+* 06.2015 - 11.2016 - **“[GameDuell GmbH](http://inside.gameduell.com/)“**(Berlin, Germany) Java Developer.
 * 07.2014 - 05.2015 - **“[Deploy Inc.](http://deployinc.com/)“**(Belgrade, Serbia) Senior Software Engineer. I was involved in development of "[Ray Super Remote](http://www.ray.co/)" project as backend(Spring, Scala) and Android developer.
 * 10.2013 - 06.2014 - **“[Digibonus](http://www.digibonus.com/)“**(Belgrade, Serbia) Java-developer. Worked as part of the team developing “Digibonus“ marketing platform. Technologies such as Spring, Hibernate, Redis, Amazon Cloud were used.
 * 04.2010 - 05.2013 – **“Ozero”**(Belgrade, Serbia) Java-developer. Participated in "[Rockit](http://www.rockit.me/)" startup and "[LegalMonkeys](http://legalmonkeys.com/)" company project. Worked as a member of an Agile development team. The following development practices were used: pair programming, test-driven development, behavior-driven development, continuous delivery, Scrum. And technologies such as Java EE (JSF, JPA) GWT, Maven, subversion, git, Android, liquibase, MySql, Amazon Cloud, Web Services based on a REST architecture.
@@ -24,14 +28,13 @@
 * 10.2004 - 10.2007 –  **“Unicom”**(Irkutsk, Russia) PHP-developer (also project manager) Gained knowledge of web development and teamwork.
 
 ## Technologies
-* Frameworks: Java EE, Spring, JSF, JPA, JAXB, GWT, Seam, Node.js, Scala
+* Frameworks: Kotlin,Spring,Java EE, JSF, JPA, JAXB, GWT, Seam, Node.js, Scala
 * Continuous Delivery: Jenkins, Git, Subversion, Maven, Nexus and Liquibase
 * Database: MySql, Postgress, Redis, MongoDB, CauchDB
 * Code quality: CheckStyle, Findbugs, Codecoverage, Sonar and JSHint
 * Web: JavaScript, AngularJS, HTML5, CSS, JQuery
 * Testing: JUnit, TestNG, Selenium and Cucumber
 * Mobile: Android
-* Platforms: Linux, OS X, and Windows
 * Architectures: RESTful webservices, server-side web, client-side web
 
 ## Additional Info
@@ -44,14 +47,17 @@
  * [Word Check API](http://word.parseapp.com/) - REST API that allows to check existence of a word. 
  * [BacketDB](https://github.com/gimlet2/backetdb) - Experimental NoSQL database for operating on collections of objects with aggregation functions.
  * [IntervalRunning](https://apps.getpebble.com/en_US/application/5601ba5e25a99dd523000080) - Pebble sport app for interval training tracking.
+ * [kottpd](https://github.com/gimlet2/kottpd) - REST framework written in pure Kotlin
 
 ### Conferences
 * Nonick 2009 – 28 April 2009. I presented my project about automated posting upcoming events from Google Calendar to Twitter.
 * The conference of young scientists of Math at Angasolka, Russia – 2010. Presented the project of automatic generation of web-application based on metadata of database structure. The paper was published in related scientific magazine.
 * Making talks on Hack&Tell meetup
+* Active member of "Kotlin User Group Berlin"
 
 ### Languages
 1. Russian – native;
 2. English – fluent;
 3. Serbian – intermediate.
-4. Spanish – basic;
+4. German – basic;
+5. Spanish – basic;
