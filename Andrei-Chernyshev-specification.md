@@ -28,11 +28,11 @@
 * 10.2004 - 10.2007 –  **“Unicom”**(Irkutsk, Russia) PHP-developer (also project manager) Gained knowledge of web development and teamwork.
 
 ## Technologies
-* Frameworks: Kotlin,Spring,Java EE, JSF, JPA, JAXB, GWT, Seam, Node.js, Scala
+* Frameworks: Kotlin, Spring, Java EE, JSF, JPA, JAXB, GWT, Seam, Node.js, Scala, PHP
 * Continuous Delivery: Jenkins, Git, Subversion, Maven, Nexus and Liquibase
 * Database: MySql, Postgress, Redis, MongoDB, CauchDB
 * Code quality: CheckStyle, Findbugs, Codecoverage, Sonar and JSHint
-* Web: JavaScript, AngularJS, HTML5, CSS, JQuery
+* Web: JavaScript, AngularJS, VueJS, HTML5, CSS, JQuery
 * Testing: JUnit, TestNG, Selenium and Cucumber
 * Mobile: Android
 * Architectures: RESTful webservices, server-side web, client-side web
