@@ -11,6 +11,8 @@
 
 **blog:** https://medium.com/@andrei.chernyshev
 
+**twitter:** [@gimlet2](https://twitter.com/@gimlet2)
+
 **location**: [Germany, Berlin](https://goo.gl/maps/azfoLJeHN6R2)
 ## Education
 * 2004 &mdash; 2009 **Irkutsk State University(ISU)**, Institute of Math, Economics and Informatics in Irkutsk, Russia. Specialist Degree in math and programming. Diploma with honors.
@@ -54,6 +56,7 @@
 * The conference of young scientists of Math at Angasolka, Russia – 2010. Presented the project of automatic generation of web-application based on metadata of database structure. The paper was published in related scientific magazine.
 * Making talks on Hack&Tell meetup
 * Active member of "Kotlin User Group Berlin"
+* [Conference for Kotliner](https://www.conferenceforkotliners.com) in Budapest 2018 - talk about Kotlin use case in Outfittery.
 
 ### Languages
 1. Russian – native;
