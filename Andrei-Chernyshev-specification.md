@@ -57,6 +57,7 @@
 * Making talks on Hack&Tell meetup
 * Active member of "Kotlin User Group Berlin"
 * [Conference for Kotliner](https://www.conferenceforkotliners.com) in Budapest 2018 - talk about Kotlin use case in Outfittery.
+* [Paris Containers Day 2018](https://paris-container-day.fr) - talk about Serverless with Kubeless use case in Outfittery. Video - [https://www.youtube.com/watch?v=wtRzQOoYcqM](https://www.youtube.com/watch?v=wtRzQOoYcqM)
 
 ### Languages
 1. Russian – native;
