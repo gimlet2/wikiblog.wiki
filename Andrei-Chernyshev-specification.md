@@ -19,7 +19,8 @@
 * 01.2009 - 06.2009 **University of Deusto**, ESID in Bilbao, Spain. Participated in Erasmus-Mundus exchange program for undergraduates. 
 
 ## Work Experience
-* 12.2016 - present time - **“[Outfittery Gmbh](https://www.outfittery.de)“**(Berlin, Germany) Senior Software Engineer, Microservices in Kotlin.
+* 07.2019 - present time - **[Delivery Hero](https://www.deliveryhero.com/)** Senior Software Engineer
+* 12.2016 - 06.2019 - **“[Outfittery Gmbh](https://www.outfittery.de)“**(Berlin, Germany) Senior Software Engineer, Microservices in Kotlin. Developed A/B testing platform.
 * 06.2015 - 11.2016 - **“[GameDuell GmbH](http://inside.gameduell.com/)“**(Berlin, Germany) Java Developer.
 * 07.2014 - 05.2015 - **“[Deploy Inc.](http://deployinc.com/)“**(Belgrade, Serbia) Senior Software Engineer. I was involved in development of "[Ray Super Remote](http://www.ray.co/)" project as backend(Spring, Scala) and Android developer.
 * 10.2013 - 06.2014 - **“[Digibonus](http://www.digibonus.com/)“**(Belgrade, Serbia) Java-developer. Worked as part of the team developing “Digibonus“ marketing platform. Technologies such as Spring, Hibernate, Redis, Amazon Cloud were used.
