@@ -1,9 +1,9 @@
 ## Contact Information
-<img width="180px" src="https://photos-3.dropbox.com/t/2/AACetSB-Kpx8CTEQyNbKLpushJcPiyogXQ6l_Yj5-jkvHA/12/4094109/jpeg/32x32/3/1499277600/0/2/_DSC8763-s.jpg/EPrEiQMY5x0gAigC/cVao9Qz0CEhSOAO5JgVZfgbYoQnunc5qLwHjviCmIik?dl=0&size=2048x1536&size_mode=3" align="right"/>
+<img width="180px" src="https://avatars.githubusercontent.com/u/758568?s=400&u=80eda109af50346894ccc2a4f55543f2149427a1&v=4" align="right"/>
 
 **name:** Andrei Chernyshev 
 
-**email (gtalk as well):** [andrey.chernishov@gmail.com](mailto:andrey.chernishov@gmail.com)
+**email:** [andrey.chernishov@gmail.com](mailto:andrey.chernishov@gmail.com)
 
 **skype:** [gimlet8](skype:gimlet8)
 
@@ -19,7 +19,7 @@
 * 01.2009 - 06.2009 **University of Deusto**, ESID in Bilbao, Spain. Participated in Erasmus-Mundus exchange program for undergraduates. 
 
 ## Work Experience
-* 07.2019 - present time - **[Delivery Hero](https://www.deliveryhero.com/)** Senior Software Engineer
+* 07.2019 - present time - **[Delivery Hero](https://www.deliveryhero.com/)** Senior Software Engineer, Team lead of Tooling squad in Fintech. Get things done.
 * 12.2016 - 06.2019 - **“[Outfittery Gmbh](https://www.outfittery.de)“**(Berlin, Germany) Senior Software Engineer, Microservices in Kotlin. Developed A/B testing platform.
 * 06.2015 - 11.2016 - **“[GameDuell GmbH](http://inside.gameduell.com/)“**(Berlin, Germany) Java Developer.
 * 07.2014 - 05.2015 - **“[Deploy Inc.](http://deployinc.com/)“**(Belgrade, Serbia) Senior Software Engineer. I was involved in development of "[Ray Super Remote](http://www.ray.co/)" project as backend(Spring, Scala) and Android developer.
@@ -31,14 +31,15 @@
 * 10.2004 - 10.2007 –  **“Unicom”**(Irkutsk, Russia) PHP-developer (also project manager) Gained knowledge of web development and teamwork.
 
 ## Technologies
-* Frameworks: Kotlin, Spring, Java EE, JSF, JPA, JAXB, GWT, Seam, Node.js, Scala, PHP
-* Continuous Delivery: Jenkins, Git, Subversion, Maven, Nexus and Liquibase
-* Database: MySql, Postgress, Redis, MongoDB, CauchDB
+* Programming languages: Kotlin, Java, Go, Python, JavaSript, Scala, Rust, PHP
+* Frameworks:  Spring[Boot], Ktor, Flusk, Java EE, Node.js 
+* Ops part of DevOps: Kubernetes, AWS, Docker, Serveless, Helm
+* Continuous Delivery: Jenkins, Git, Gradle, Maven, Flyway and Liquibase
+* Database: MySql, Postgress, Redis, MongoDB
 * Code quality: CheckStyle, Findbugs, Codecoverage, Sonar and JSHint
-* Web: JavaScript, AngularJS, VueJS, HTML5, CSS, JQuery
+* Web: AngularJS, VueJS
 * Testing: JUnit, TestNG, Selenium and Cucumber
 * Mobile: Android
-* Architectures: RESTful webservices, server-side web, client-side web
 
 ## Additional Info
 
