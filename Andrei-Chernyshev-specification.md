@@ -5,8 +5,6 @@
 
 **email:** [andrey.chernishov@gmail.com](mailto:andrey.chernishov@gmail.com)
 
-**skype:** [gimlet8](skype:gimlet8)
-
 **github:** [gimlet2](https://github.com/gimlet2)
 
 **blog:** https://medium.com/@andrei.chernyshev
@@ -19,7 +17,7 @@
 * 01.2009 - 06.2009 **University of Deusto**, ESID in Bilbao, Spain. Participated in Erasmus-Mundus exchange program for undergraduates. 
 
 ## Work Experience
-* 07.2019 - present time - **[Delivery Hero](https://www.deliveryhero.com/)** Senior Software Engineer, Team lead of Tooling squad in Fintech. Get things done.
+* 07.2019 - present time - **[Delivery Hero](https://www.deliveryhero.com/)** Staff Software Engineer, Team lead of Tooling squad in Fintech. Focus on Developer Experience.
 * 12.2016 - 06.2019 - **“[Outfittery Gmbh](https://www.outfittery.de)“**(Berlin, Germany) Senior Software Engineer, Microservices in Kotlin. Developed A/B testing platform.
 * 06.2015 - 11.2016 - **“[GameDuell GmbH](http://inside.gameduell.com/)“**(Berlin, Germany) Java Developer.
 * 07.2014 - 05.2015 - **“[Deploy Inc.](http://deployinc.com/)“**(Belgrade, Serbia) Senior Software Engineer. I was involved in development of "[Ray Super Remote](http://www.ray.co/)" project as backend(Spring, Scala) and Android developer.
