@@ -17,7 +17,8 @@
 * 01.2009 - 06.2009 **University of Deusto**, ESID in Bilbao, Spain. Participated in Erasmus-Mundus exchange program for undergraduates. 
 
 ## Work Experience
-* 07.2019 - present time - **[Delivery Hero](https://www.deliveryhero.com/)** Staff Software Engineer, Team lead of Tooling squad in Fintech. Focus on Developer Experience.
+* 05.2022 - present time - **[PayRails](https://payrails.com)** Principal Software Engineer. Focus on payment provider integration.
+* 07.2019 - 04.2022 - **[Delivery Hero](https://www.deliveryhero.com/)** Staff Software Engineer, Team lead of Tooling squad in Fintech. Focus on Developer Experience.
 * 12.2016 - 06.2019 - **“[Outfittery Gmbh](https://www.outfittery.de)“**(Berlin, Germany) Senior Software Engineer, Microservices in Kotlin. Developed A/B testing platform.
 * 06.2015 - 11.2016 - **“[GameDuell GmbH](http://inside.gameduell.com/)“**(Berlin, Germany) Java Developer.
 * 07.2014 - 05.2015 - **“[Deploy Inc.](http://deployinc.com/)“**(Belgrade, Serbia) Senior Software Engineer. I was involved in development of "[Ray Super Remote](http://www.ray.co/)" project as backend(Spring, Scala) and Android developer.
@@ -62,6 +63,6 @@
 ### Languages
 1. Russian – native;
 2. English – fluent;
-3. Serbian – intermediate.
-4. German – basic;
+3. German – intermediate;
+4. Serbian – intermediate.
 5. Spanish – basic;
