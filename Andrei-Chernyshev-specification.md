@@ -1,19 +1,14 @@
 ## Contact Information
 <img width="180px" src="https://avatars.githubusercontent.com/u/758568?s=400&u=80eda109af50346894ccc2a4f55543f2149427a1&v=4" align="right"/>
 
-**name:** Andrei Chernyshev 
+* **name:** Andrei Chernyshev 
+* **email:** [andrey.chernishov@gmail.com](mailto:andrey.chernishov@gmail.com)
+* **github:** [gimlet2](https://github.com/gimlet2)
+* **linkedin:** [andrei-chernyshev](https://www.linkedin.com/in/andrei-chernyshev-6593b728/)
+* **blog:** https://restmonkeys.com
+* **twitter:** [@gimlet2](https://twitter.com/@gimlet2)
+* **location**: [Germany, Berlin](https://goo.gl/maps/azfoLJeHN6R2)
 
-**email:** [andrey.chernishov@gmail.com](mailto:andrey.chernishov@gmail.com)
-
-**github:** [gimlet2](https://github.com/gimlet2)
-
-**linkedin:** [andrei-chernyshev](https://www.linkedin.com/in/andrei-chernyshev-6593b728/)
-
-**blog:** https://restmonkeys.com
-
-**twitter:** [@gimlet2](https://twitter.com/@gimlet2)
-
-**location**: [Germany, Berlin](https://goo.gl/maps/azfoLJeHN6R2)
 ## Education
 * 2004 &mdash; 2009 **Irkutsk State University(ISU)**, Institute of Math, Economics and Informatics in Irkutsk, Russia. Specialist Degree in math and programming. Diploma with honors.
 * 01.2009 - 06.2009 **University of Deusto**, ESID in Bilbao, Spain. Participated in Erasmus-Mundus exchange program for undergraduates. 
@@ -64,8 +59,8 @@
  
 
 ### Languages
-1. Russian – native
-2. English – fluent
-3. German – intermediate
-4. Serbian – intermediate
-5. Spanish – basic
+* Russian – native
+* English – fluent
+* German – intermediate
+* Serbian – intermediate
+* Spanish – basic
