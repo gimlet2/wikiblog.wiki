@@ -7,7 +7,9 @@
 
 **github:** [gimlet2](https://github.com/gimlet2)
 
-**blog:** https://medium.com/@andrei.chernyshev
+**linkedin:** [andrei-chernyshev](https://www.linkedin.com/in/andrei-chernyshev-6593b728/)
+
+**blog:** https://restmonkeys.com
 
 **twitter:** [@gimlet2](https://twitter.com/@gimlet2)
 
@@ -17,8 +19,8 @@
 * 01.2009 - 06.2009 **University of Deusto**, ESID in Bilbao, Spain. Participated in Erasmus-Mundus exchange program for undergraduates. 
 
 ## Work Experience
-* 05.2022 - present time - **[PayRails](https://payrails.com)** Principal Software Engineer. Focus on payment provider integration.
-* 07.2019 - 04.2022 - **[Delivery Hero](https://www.deliveryhero.com/)** Staff Software Engineer, Team lead of Tooling squad in Fintech. Focus on Developer Experience.
+* 05.2022 - present time - **[PayRails](https://payrails.com)** Principal Software Engineer. Focus on payment provider integration. 
+* 07.2019 - 04.2022 - **[Delivery Hero](https://www.deliveryhero.com/)** Staff Software Engineer, Engineering manager of Tooling squad in the Fintech department with main focus on Developer Experience.
 * 12.2016 - 06.2019 - **“[Outfittery Gmbh](https://www.outfittery.de)“**(Berlin, Germany) Senior Software Engineer, Microservices in Kotlin. Developed A/B testing platform.
 * 06.2015 - 11.2016 - **“[GameDuell GmbH](http://inside.gameduell.com/)“**(Berlin, Germany) Java Developer.
 * 07.2014 - 05.2015 - **“[Deploy Inc.](http://deployinc.com/)“**(Belgrade, Serbia) Senior Software Engineer. I was involved in development of "[Ray Super Remote](http://www.ray.co/)" project as backend(Spring, Scala) and Android developer.
@@ -31,13 +33,13 @@
 
 ## Technologies
 * Programming languages: Kotlin, Java, Go, Python, JavaSript, Scala, Rust, PHP
-* Frameworks:  Spring[Boot], Ktor, Flusk, Java EE, Node.js 
+* Frameworks:  Spring[Boot], Ktor, Flusk, Temporal.io, Java EE, Node.js 
 * Ops part of DevOps: Kubernetes, AWS, Docker, Serveless, Helm
-* Continuous Delivery: Jenkins, Git, Gradle, Maven, Flyway and Liquibase
+* Continuous Delivery: GitHub Actions, Jenkins, Git, Gradle, Maven, Flyway and Liquibase
 * Database: MySql, Postgress, Redis, MongoDB
-* Code quality: CheckStyle, Findbugs, Codecoverage, Sonar and JSHint
+* Code quality: CheckStyle, Codecoverage, Sonar and JSHint
 * Web: AngularJS, VueJS
-* Testing: JUnit, TestNG, Selenium and Cucumber
+* Testing: JUnit, TestNG, Playwright, Selenium and Cucumber
 * Mobile: Android
 
 ## Additional Info
@@ -53,16 +55,17 @@
  * [kottpd](https://github.com/gimlet2/kottpd) - REST framework written in pure Kotlin
 
 ### Conferences
+* [Paris Containers Day 2018](https://paris-container-day.fr) - talk about Serverless with Kubeless use case in Outfittery. Video - [https://www.youtube.com/watch?v=wtRzQOoYcqM](https://www.youtube.com/watch?v=wtRzQOoYcqM) 
+* [Conference for Kotliner](https://www.conferenceforkotliners.com) in Budapest 2018 - talk about Kotlin use case in Outfittery.
 * Nonick 2009 – 28 April 2009. I presented my project about automated posting upcoming events from Google Calendar to Twitter.
 * The conference of young scientists of Math at Angasolka, Russia – 2010. Presented the project of automatic generation of web-application based on metadata of database structure. The paper was published in related scientific magazine.
-* Making talks on Hack&Tell meetup
+* Making talks on Hack&Tell meetup, Berlin
 * Active member of "Kotlin User Group Berlin"
-* [Conference for Kotliner](https://www.conferenceforkotliners.com) in Budapest 2018 - talk about Kotlin use case in Outfittery.
-* [Paris Containers Day 2018](https://paris-container-day.fr) - talk about Serverless with Kubeless use case in Outfittery. Video - [https://www.youtube.com/watch?v=wtRzQOoYcqM](https://www.youtube.com/watch?v=wtRzQOoYcqM)
+ 
 
 ### Languages
-1. Russian – native;
-2. English – fluent;
-3. German – intermediate;
-4. Serbian – intermediate.
-5. Spanish – basic;
+1. Russian – native
+2. English – fluent
+3. German – intermediate
+4. Serbian – intermediate
+5. Spanish – basic
